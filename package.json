@@ -1,0 +1,17 @@
+{
+  "name": "semantic-ecommerce-dedupe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/run_example.ts",
+    "test": "node --experimental-strip-types src/semantic_dedupe.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "openai": "^4.80.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
